@@ -284,7 +284,7 @@ function Nav() {
 
 function Footer() {
   return (
-    <div>
+    <div className='site-footer-wrapper'>
       <svg id="footer-svg" viewBox="0 0 500 25" preserveAspectRatio="none">
         <polygon points="0,25 500,25 500,0" fill="black" />
       </svg>
